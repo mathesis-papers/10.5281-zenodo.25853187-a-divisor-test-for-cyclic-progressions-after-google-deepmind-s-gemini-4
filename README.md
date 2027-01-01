@@ -5,13 +5,15 @@
 A Gemini 4 formalization in Google DeepMind's Formal Papers project (5 December 2026, item 2) refuted Liber's Conjecture 5.1 (arXiv:2509.07926v2, §5, p. 12) at (3,2,2). We give another example at (3,2,4). From Amiot's generator classification (2009, Theorems 1–3 and the reduction on p. 11) we derive a divisor test for the gcd of the least positive step with the length and determine when allowing all steps 0 < d < N changes the answer. We also characterize the pairs of distinct residues meeting every L-term progression modulo N for 3 ≤ L ≤ N.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25853188](https://doi.org/10.5281/zenodo.25853188)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25853187](https://doi.org/10.5281/zenodo.25853187)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [liber-cyclic-progression-gcd](https://mathesis-omega-research.apps.chrono-ai.fun/papers/liber-cyclic-progression-gcd?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A divisor test for cyclic progressions after Google DeepMind's Gemini 4 refutation of Liber's Conjecture 5.1. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/liber-cyclic-progression-gcd?version=1
+Haobo Ma, Wenlin Zhang (2026). A divisor test for cyclic progressions after Google DeepMind's Gemini 4 refutation of Liber's Conjecture 5.1. Mathesis, version 1. https://doi.org/10.5281/zenodo.25853188
 
 ## Statement progress
 
